@@ -13,7 +13,7 @@ Based on the official [Lightkurve "Searching & downloading Kepler, K2, and TESS 
 
 1. Clone the repository and navigate into the project folder:
     ```bash
-    git clone [https://github.com/mjsovich/lightkurve_projects.git](https://github.com/mjsovich/lightkurve_projects.git)
+    git clone https://github.com/mjsovich/lightkurve_projects.git
     cd lightkurve_projects
     cd lightkurve_tut
     ```
