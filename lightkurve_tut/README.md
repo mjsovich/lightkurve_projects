@@ -42,3 +42,7 @@ Based on the official [Lightkurve "Searching & downloading Kepler, K2, and TESS 
     ```
 2. Open `fetch_mission_data.ipynb`
 3. Select the virtual environment's Python kernel and run the cells sequentially to query the Mikulski Archive for Space Telescopes (MAST) for Kepler and K2 observations.
+
+## Resources
+
+This project relies on [Lightkurve](https://github.com/lightkurve/lightkurve), an open-source Python tool for Kepler and TESS data analysis ([Lightkurve Collaboration, 2018](http://adsabs.harvard.edu/abs/2018ascl.soft12013L)).
