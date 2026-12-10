@@ -7,6 +7,9 @@ Based on the official [Lightkurve "Searching & downloading Kepler, K2, and TESS 
 ## Repository Contents
 
 * `fetch_mission_data.ipynb` - Jupyter Notebook with code examples and search outputs for targets such as `KIC 3733346` and `TRAPPIST-1`.
+* `using_light_curve.ipynb` - Jupyter Notebook with code examples to plot light curve files and access light curve metadata.
+* `using_target_pixel_files.ipynb` - Jupyter Notebook with code examples to download and plot target pixel files and access target pixel file metadata.
+* `plotting_target_pixel_files.ipynb` - Jupyter Notebook with code examples to plot target pixel file background and extract and plot flux from a target pixel file.
 * `requirements.txt` - Exact Python package dependencies needed to reproduce the environment.
 
 ## Setup & Installation
@@ -40,7 +43,7 @@ Based on the official [Lightkurve "Searching & downloading Kepler, K2, and TESS 
     ```bash
     jupyter lab
     ```
-2. Open `fetch_mission_data.ipynb`
+2. Open `fetch_mission_data.ipynb` 
 3. Select the virtual environment's Python kernel and run the cells sequentially to query the Mikulski Archive for Space Telescopes (MAST) for Kepler and K2 observations.
 
 ## Resources
